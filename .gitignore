@@ -1,0 +1,10 @@
+data/images/
+data/labels/
+runs/
+*.pt
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+*.txt
